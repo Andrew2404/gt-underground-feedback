@@ -1,0 +1,12 @@
+node_modules/
+.agents/
+.tmp_service_docs/
+.next/
+.wrangler/
+dist/
+.local/
+.env
+.env.local
+coverage/
+npm-debug.log*
+*.tsbuildinfo

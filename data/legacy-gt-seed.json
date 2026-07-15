@@ -1,0 +1,1807 @@
+{
+  "_meta": {
+    "description": "GT Group Underground Container Management System — full seed (catalog + all locations + historical repair tallies). UI text is Georgian; keep addresses/nicknames verbatim.",
+    "catalog_ceiling_total": 64920.0
+  },
+  "contract_settings": {
+    "discount_pct": 0,
+    "out_of_catalog_cap_pct": 10,
+    "service_window_end": "2026-12-31",
+    "last_request_date": "2026-11-02",
+    "technical_contact": "ანი ჩარელაშვილი 599 02 44 95"
+  },
+  "repair_catalog": [
+    {
+      "id": 1,
+      "name_ka": "მიმღები ურნის შეპოხვა",
+      "unit": "ცალი",
+      "ceiling_price": 110.0
+    },
+    {
+      "id": 2,
+      "name_ka": "მიწისქვეშ არსებული სისტემის შეპოხვა შეპოხვა",
+      "unit": "ცალი",
+      "ceiling_price": 110.0
+    },
+    {
+      "id": 3,
+      "name_ka": "მიმღები თავაკის იზოლაციის გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 90.0
+    },
+    {
+      "id": 4,
+      "name_ka": "საფეხმავლო ხუფის იზოლაციის გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 200.0
+    },
+    {
+      "id": 5,
+      "name_ka": "მიმღები თავაკი სრულიად გამოცვლა Ikon - 510",
+      "unit": "ცალი",
+      "ceiling_price": 9000.0
+    },
+    {
+      "id": 6,
+      "name_ka": "მიმღები თავაკი სრულიად გამოცვლა Ikon - 600",
+      "unit": "ცალი",
+      "ceiling_price": 9300.0
+    },
+    {
+      "id": 7,
+      "name_ka": "მიმღები ურნის თავის დადუღება პედლის მექანიზმზე ლაზერით",
+      "unit": "ცალი",
+      "ceiling_price": 440.0
+    },
+    {
+      "id": 8,
+      "name_ka": "პედლის ჭანჭიკის გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 30.0
+    },
+    {
+      "id": 9,
+      "name_ka": "მიმღები ურნის პედლის მექანიზმის გამოცვლა Ikon 510",
+      "unit": "ცალი",
+      "ceiling_price": 3800.0
+    },
+    {
+      "id": 10,
+      "name_ka": "მიმღები ურნის პედლის მექანიზმის გამოცვლა Ikon 600",
+      "unit": "ცალი",
+      "ceiling_price": 3900.0
+    },
+    {
+      "id": 11,
+      "name_ka": "მიმღები ურნის პედლის გამოცვლა Ikon 510",
+      "unit": "ცალი",
+      "ceiling_price": 700.0
+    },
+    {
+      "id": 12,
+      "name_ka": "მიმღები ურნის პედალის გამოცვლა Ikon 600",
+      "unit": "ცალი",
+      "ceiling_price": 860.0
+    },
+    {
+      "id": 13,
+      "name_ka": "თბილისის გერბი უჟანგავი ფოლადის მონტაჭით",
+      "unit": "ცალი",
+      "ceiling_price": 550.0
+    },
+    {
+      "id": 14,
+      "name_ka": "საფეხმავლო ხუფის ამორტიზატორების წყვილის გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 3300.0
+    },
+    {
+      "id": 15,
+      "name_ka": "უსაფრთხოების პლათფორმის სრული სისტემის გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 22200.0
+    },
+    {
+      "id": 16,
+      "name_ka": "უსაფრთხოების პლათფორმის ჩამკეტი კბილების გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 900.0
+    },
+    {
+      "id": 17,
+      "name_ka": "უსაფრთხოების პლათფორმის დიდი ამორტიზატორის გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 700.0
+    },
+    {
+      "id": 18,
+      "name_ka": "უსაფრთხოების პლათფორმის პატარა ამორტიზატორების გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 650.0
+    },
+    {
+      "id": 19,
+      "name_ka": "კონტეინერის გამოცვლა 3მ3 (მხოლოდ პლასტმასის კონტეინერი)",
+      "unit": "ცალი",
+      "ceiling_price": 4500.0
+    },
+    {
+      "id": 20,
+      "name_ka": "კონტეინერის ამწევი ხარიხაის გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 1720.0
+    },
+    {
+      "id": 21,
+      "name_ka": "კონტეინერის კარაბინების გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 195.0
+    },
+    {
+      "id": 22,
+      "name_ka": "კონტეინერის გვერდითა ყურების გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 700.0
+    },
+    {
+      "id": 23,
+      "name_ka": "კონტეინერის დამცავი ხარიხარ გამოცვლა",
+      "unit": "ცალი",
+      "ceiling_price": 300.0
+    },
+    {
+      "id": 24,
+      "name_ka": "საფეხმავლო ხუფის საკეტი",
+      "unit": "ცალი",
+      "ceiling_price": 590.0
+    },
+    {
+      "id": 25,
+      "name_ka": "ახალი ბორდიური გრძივი მეტრობით (დემონტაჟი/მონტაჟით )",
+      "unit": "გრძ.მ",
+      "ceiling_price": 75.0
+    }
+  ],
+  "districts": [
+    {
+      "name_ka": "ვაკე",
+      "streets": [
+        {
+          "name_ka": "ყიფშიძე",
+          "locations": [
+            {
+              "location_order": 1,
+              "address_ka": "მიქელაძის 9",
+              "nickname_ka": "ჩეხეთის საელჩო",
+              "total_systems": 10,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 14,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 15,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 22,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 2,
+              "address_ka": "მიქელაძის 19",
+              "nickname_ka": "კარფურის უკან",
+              "total_systems": 10,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 20,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 22,
+                  "quantity": 5
+                }
+              ]
+            },
+            {
+              "location_order": 3,
+              "address_ka": "ყიფშიძის 13",
+              "nickname_ka": "სტადიონი",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 22,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 4,
+              "address_ka": "ყიფშიძის 9ბ",
+              "nickname_ka": "ორი ნაბიჯი",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 14,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 15,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 5,
+              "address_ka": "ყიფშიძის 7",
+              "nickname_ka": "ნიკორა / GPS",
+              "total_systems": 7,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 11,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 6,
+              "address_ka": "ყიფშიძის 2",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 20,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 7,
+              "address_ka": "ყიფშიძის 2ბ",
+              "nickname_ka": "ახალი კორპუსი",
+              "total_systems": 7,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name_ka": "მელიქიშვილი",
+          "locations": [
+            {
+              "location_order": 1,
+              "address_ka": "მელიქ 18",
+              "nickname_ka": "იმქექსი",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 2,
+              "address_ka": "მელიქ 16",
+              "nickname_ka": "სპარ",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 3,
+              "address_ka": "მელიქ 12",
+              "nickname_ka": "",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 4,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 4,
+              "address_ka": "მელიქ 10",
+              "nickname_ka": "სასტ. ფილარმონია",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 4,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 5,
+              "address_ka": "მელიქიშვილის 8",
+              "nickname_ka": "ტერა ბანკი",
+              "total_systems": 3,
+              "repairs": []
+            },
+            {
+              "location_order": 6,
+              "address_ka": "კოსტავას 24",
+              "nickname_ka": "კორპუსი",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 7,
+              "address_ka": "მელიქიშვილის 1",
+              "nickname_ka": "ფილარმონია",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 8,
+              "address_ka": "მელიქიშვილის 17",
+              "nickname_ka": "",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 4,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 9,
+              "address_ka": "მელიქიშვილის 37",
+              "nickname_ka": "თიბისი",
+              "total_systems": 5,
+              "repairs": []
+            }
+          ]
+        },
+        {
+          "name_ka": "ჭავჭავაძე ლუწები",
+          "locations": [
+            {
+              "location_order": 1,
+              "address_ka": "ჭავჭავაძის 74",
+              "nickname_ka": "Liberty",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 20,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 2,
+              "address_ka": "ჭავჭავაძის 66",
+              "nickname_ka": "მედი კანა",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 3,
+              "address_ka": "ჭავჭავაძის 62",
+              "nickname_ka": "Red Berry",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 4,
+              "address_ka": "ჭავჭავაძის 58",
+              "nickname_ka": "სტუდიო",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 5,
+              "address_ka": "ჭავჭავაძის 54",
+              "nickname_ka": "One Price",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 20,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 6,
+              "address_ka": "ჭავჭავაძის 46",
+              "nickname_ka": "New Trend",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 7,
+              "address_ka": "ჭავჭავაძის 42",
+              "nickname_ka": "ლუტეცია",
+              "total_systems": 5,
+              "repairs": []
+            },
+            {
+              "location_order": 8,
+              "address_ka": "ჭავჭავაძის 34",
+              "nickname_ka": "იოსო",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 15,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 9,
+              "address_ka": "ჭავჭავაძის 28",
+              "nickname_ka": "GPC",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 10,
+              "address_ka": "ჭავჭავაძს 16",
+              "nickname_ka": "რონიკო",
+              "total_systems": 4,
+              "repairs": []
+            },
+            {
+              "location_order": 11,
+              "address_ka": "ჭავჭავაძის 8",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 20,
+                  "quantity": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name_ka": "ჭავჭავაძე კენტები",
+          "locations": [
+            {
+              "location_order": 1,
+              "address_ka": "ჭავჭავაძის 5",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": []
+            },
+            {
+              "location_order": 2,
+              "address_ka": "ჭავჭაძის 7",
+              "nickname_ka": "რონის პიცა",
+              "total_systems": 4,
+              "repairs": []
+            },
+            {
+              "location_order": 3,
+              "address_ka": "ჭავჭავაძის 11",
+              "nickname_ka": "One Price",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 4,
+              "address_ka": "ჭავჭავაძის 17",
+              "nickname_ka": "Techno Lab",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 20,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 5,
+              "address_ka": "ჭავჭავაძის 23",
+              "nickname_ka": "Manamo",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 14,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 6,
+              "address_ka": "ჭავჭავაძის 31",
+              "nickname_ka": "მშენებარე",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 7,
+              "address_ka": "ჭავჭავაძის 35",
+              "nickname_ka": "თურქეთის საელჩო",
+              "total_systems": 5,
+              "repairs": []
+            },
+            {
+              "location_order": 8,
+              "address_ka": "ჭავჭავაძის 39",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": []
+            },
+            {
+              "location_order": 9,
+              "address_ka": "ჭავჭავაძის 41",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 9,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name_ka": "ბაგები",
+          "locations": [
+            {
+              "location_order": 1,
+              "address_ka": "წყნეთის გზატკ. 1",
+              "nickname_ka": "ეკლესია",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 22,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 2,
+              "address_ka": "წყნეთის გზატკ. 2",
+              "nickname_ka": "Domusi B Block",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 3,
+              "address_ka": "წყნეთის გზატკ. 15",
+              "nickname_ka": "ავერსი",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 4,
+              "address_ka": "წყნეთის გზატკ.",
+              "nickname_ka": "ნიკორა",
+              "total_systems": 7,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 5,
+              "address_ka": "წყნეთის გზატკ. 2",
+              "nickname_ka": "Domusi D Block",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 6,
+              "address_ka": "წყნეთის გზატკ. 23ბ",
+              "nickname_ka": "ორი ნაბიჯი",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 7,
+              "address_ka": "წყნეთის გზატკ. 23",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 8,
+              "address_ka": "წყნეთის გზატკ. 20",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 4
+                }
+              ]
+            },
+            {
+              "location_order": 9,
+              "address_ka": "წყნეთის გზატკ. 22",
+              "nickname_ka": "",
+              "total_systems": 2,
+              "repairs": [
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 10,
+              "address_ka": "წყნეთის გზატკ. 25",
+              "nickname_ka": "სკოლა",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 11,
+              "address_ka": "წყნეთის გზატკ. 27",
+              "nickname_ka": "ზღაპარი",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 12,
+              "address_ka": "წყნეთის გზატკ. 41ა",
+              "nickname_ka": "",
+              "total_systems": 6,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 13,
+              "address_ka": "წყნეთის გზატკ. 49",
+              "nickname_ka": "star",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 14,
+              "address_ka": "წყნეთის გზატკ. 52",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 16,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 15,
+              "address_ka": "უჩანეიშვილის ასახვევი",
+              "nickname_ka": "GWP",
+              "total_systems": 3,
+              "repairs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name_ka": "ისანი",
+      "streets": [
+        {
+          "name_ka": "ისანი",
+          "locations": [
+            {
+              "location_order": 1,
+              "address_ka": "დედოფლის 53",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 8,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 2,
+              "address_ka": "ბოჭორმის 12",
+              "nickname_ka": "",
+              "total_systems": 3,
+              "repairs": []
+            },
+            {
+              "location_order": 3,
+              "address_ka": "ბოჭორმის 23",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 4,
+              "address_ka": "ბოჭორმის 18",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 5,
+              "address_ka": "ბოჭორმის 29",
+              "nickname_ka": "",
+              "total_systems": 3,
+              "repairs": []
+            },
+            {
+              "location_order": 6,
+              "address_ka": "კაჩინსკის 1 - ნიკორა",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 7,
+              "address_ka": "დედოფლის გამზირი 82",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 19,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 8,
+              "address_ka": "გამზირის 50/18 საქ ბანკთან",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 9,
+              "address_ka": "დედოფლის გამზირის 57 ბ",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 10,
+              "address_ka": "დედოფლის გამზირი 78",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 11,
+              "address_ka": "დეფოფლის გამზირი 68",
+              "nickname_ka": "",
+              "total_systems": 6,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 12,
+              "address_ka": "300 არაგველის მეტრო",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 12,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 13,
+              "address_ka": "დეფოფლის გამზირი  40 - 89 სკოლა",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 12,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 14,
+              "address_ka": "დეფოფლის გამზირი 43 სკოლის საპირისპიროდ",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 15,
+              "address_ka": "დეფოფლის გამზირი 39 რომპეტროლი/სასტუმრო",
+              "nickname_ka": "",
+              "total_systems": 2,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 16,
+              "address_ka": "გუთნის 1",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 12,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 17,
+              "address_ka": "წამებულის 18",
+              "nickname_ka": "",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 8,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 18,
+              "address_ka": "წამებულის 12",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": []
+            },
+            {
+              "location_order": 19,
+              "address_ka": "დედოფლის 15",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 20,
+              "address_ka": "წამებულის 1",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 4,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 21,
+              "address_ka": "დუშეთის 30 სომხური ეკლესია",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 4,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 22,
+              "address_ka": "მეტრო ავლაბარი",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 4,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 15,
+                  "quantity": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name_ka": "წერეთელი",
+      "streets": [
+        {
+          "name_ka": "წერეთელი",
+          "locations": [
+            {
+              "location_order": 1,
+              "address_ka": "წერეთელის 1 - პანდა",
+              "nickname_ka": "",
+              "total_systems": 10,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 5
+                }
+              ]
+            },
+            {
+              "location_order": 2,
+              "address_ka": "წერეთელის 4 ალკორიუმი",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 3,
+              "address_ka": "გორის 2",
+              "nickname_ka": "",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 8,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 4,
+              "address_ka": "წერეთლის 10",
+              "nickname_ka": "კალათა",
+              "total_systems": 6,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 5,
+              "address_ka": "წერეთლის 18",
+              "nickname_ka": "მაკდონალდსი",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 6,
+              "address_ka": "წერეთლის 42",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 7,
+              "address_ka": "წერეთლის 47",
+              "nickname_ka": "",
+              "total_systems": 8,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 8,
+              "address_ka": "წერეთლის 55",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 9,
+              "address_ka": "წერეთლის 57",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 10,
+              "address_ka": "წერეთლის 67",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 11,
+              "address_ka": "წერეთლის 60",
+              "nickname_ka": "",
+              "total_systems": 6,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 12,
+              "address_ka": "წერეთლის 80",
+              "nickname_ka": "მაგთი",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 4
+                },
+                {
+                  "repair_catalog_id": 12,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 13,
+              "address_ka": "წერეთლის 69",
+              "nickname_ka": "",
+              "total_systems": 6,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 14,
+              "address_ka": "წერეთლის 73",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 15,
+              "address_ka": "წერეთლის 110",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 16,
+              "address_ka": "წერილის 114",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 17,
+              "address_ka": "წერეთლის 116",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 18,
+              "address_ka": "წერეთლის 77",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 19,
+              "address_ka": "წერეთლის 89",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 12,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 20,
+              "address_ka": "წერეთლის 93",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 12,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 21,
+              "address_ka": "წერეთლის 101",
+              "nickname_ka": "",
+              "total_systems": 6,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 8,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 24,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 22,
+              "address_ka": "წერეთლის 111",
+              "nickname_ka": "",
+              "total_systems": 6,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 23,
+              "address_ka": "წერეთლის 117",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 4
+                }
+              ]
+            },
+            {
+              "location_order": 24,
+              "address_ka": "წერეთელის 119",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 25,
+              "address_ka": "ტრანსპორტის 1",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 13,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 26,
+              "address_ka": "ტრანსპორტის 2",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                },
+                {
+                  "repair_catalog_id": 12,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 13,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 15,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 27,
+              "address_ka": "ტრანსპორტის 3",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 28,
+              "address_ka": "ტრანსპორტის 4",
+              "nickname_ka": "",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 3
+                }
+              ]
+            },
+            {
+              "location_order": 29,
+              "address_ka": "წერეთლის 142",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": [
+                {
+                  "repair_catalog_id": 6,
+                  "quantity": 1
+                }
+              ]
+            },
+            {
+              "location_order": 30,
+              "address_ka": "წერეთლის 140",
+              "nickname_ka": "",
+              "total_systems": 3,
+              "repairs": []
+            },
+            {
+              "location_order": 31,
+              "address_ka": "წერეთლის 136",
+              "nickname_ka": "",
+              "total_systems": 3,
+              "repairs": [
+                {
+                  "repair_catalog_id": 3,
+                  "quantity": 2
+                },
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 32,
+              "address_ka": "წერეთლის 128",
+              "nickname_ka": "",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 7,
+                  "quantity": 1
+                },
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            },
+            {
+              "location_order": 33,
+              "address_ka": "წერეთლის 126",
+              "nickname_ka": "",
+              "total_systems": 5,
+              "repairs": []
+            },
+            {
+              "location_order": 34,
+              "address_ka": "წერეთელი",
+              "nickname_ka": "გამოფენა",
+              "total_systems": 4,
+              "repairs": [
+                {
+                  "repair_catalog_id": 10,
+                  "quantity": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

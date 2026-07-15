@@ -1,0 +1,76 @@
+import { z } from "zod";
+
+const fault = z.object({
+  id: z.string().min(1),
+  catalogId: z.number().int().positive(),
+  name: z.string().min(1),
+  unit: z.string().min(1),
+  quantity: z.number().positive().max(10000),
+  ceilingPrice: z.number().nonnegative(),
+  note: z.string().max(1000).optional(),
+  evidenceIds: z.array(z.string()),
+});
+
+export const taskActionSchema = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("claim"), deviceId: z.string().max(120).optional() }),
+  z.object({
+    type: z.literal("update_system"),
+    systemId: z.string().min(1),
+    outcome: z.enum(["pending", "healthy", "faulty", "blocked"]),
+    blockedReason: z.string().max(500).optional(),
+    faults: z.array(fault).max(25),
+    expectedVersion: z.number().int().positive(),
+  }),
+  z.object({ type: z.literal("comment"), message: z.string().trim().min(1).max(2000) }),
+  z.object({ type: z.literal("submit"), expectedVersion: z.number().int().positive() }),
+  z.object({ type: z.literal("review"), decision: z.enum(["approve", "return"]), comment: z.string().max(2000).optional() }),
+  z.object({ type: z.literal("office_decision"), decision: z.enum(["approve", "return"]), comment: z.string().max(2000).optional() }),
+  z.object({ type: z.literal("acceptance"), decision: z.enum(["accept", "return"]), comment: z.string().max(2000).optional() }),
+  z.object({ type: z.literal("start_repair"), deviceId: z.string().max(120).optional() }),
+  z.object({ type: z.literal("complete_system"), systemId: z.string().min(1), expectedVersion: z.number().int().positive() }),
+  z.object({
+    type: z.literal("schedule_route"),
+    scheduledFor: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    expectedVersion: z.number().int().positive(),
+  }),
+  z.object({ type: z.literal("start_route"), deviceId: z.string().max(120).optional(), expectedVersion: z.number().int().positive() }),
+  z.object({
+    type: z.literal("update_route_line"),
+    checkpointId: z.string().min(1),
+    lineId: z.string().min(1),
+    status: z.enum(["confirmed", "denied", "completed"]),
+    reason: z.string().trim().max(1000).optional(),
+    expectedVersion: z.number().int().positive(),
+  }),
+  z.object({ type: z.literal("complete_route_checkpoint"), checkpointId: z.string().min(1), expectedVersion: z.number().int().positive() }),
+  z.object({
+    type: z.literal("defer_route_line"),
+    checkpointId: z.string().min(1),
+    lineId: z.string().min(1),
+    reason: z.string().trim().min(1).max(160),
+    note: z.string().trim().max(1000).optional(),
+    expectedVersion: z.number().int().positive(),
+  }),
+  z.object({
+    type: z.literal("reopen_route_line"),
+    checkpointId: z.string().min(1),
+    lineId: z.string().min(1),
+    expectedVersion: z.number().int().positive(),
+  }),
+  z.object({
+    type: z.literal("defer_checkpoint"),
+    checkpointId: z.string().min(1),
+    reason: z.string().trim().min(1).max(160),
+    note: z.string().trim().max(1000).optional(),
+    expectedVersion: z.number().int().positive(),
+  }),
+  z.object({
+    type: z.literal("pause_route"),
+    reason: z.enum(["weather", "workday_end", "safety", "vehicle_tools", "materials", "wrong_materials", "access", "tbilservice_instruction", "time_daylight", "emergency", "other"]),
+    note: z.string().trim().max(1000).optional(),
+    resumeOn: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    expectedVersion: z.number().int().positive(),
+  }),
+  z.object({ type: z.literal("resume_route"), deviceId: z.string().max(120).optional(), expectedVersion: z.number().int().positive() }),
+  z.object({ type: z.literal("submit_route"), expectedVersion: z.number().int().positive() }),
+]);
